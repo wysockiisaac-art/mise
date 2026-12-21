@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- PDFs and recipe files being shared. -->
+    <cache-path name="shared" path="shared/" />
+    <!-- Photos taken with the camera for scanning. -->
+    <cache-path name="camera" path="camera/" />
+    <!-- App updates downloaded from the GitHub release, handed to Android's installer. -->
+    <cache-path name="updates" path="updates/" />
+</paths>

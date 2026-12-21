@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Device backup and phone-to-phone transfer on Android 12+: everything except the GitHub update token. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="mise_secrets.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="mise_secrets.xml" />
+    </device-transfer>
+</data-extraction-rules>

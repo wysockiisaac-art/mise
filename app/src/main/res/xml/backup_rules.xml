@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Device backup on Android 11 and older: everything except the GitHub update token. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="mise_secrets.xml" />
+</full-backup-content>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: lets Mise update itself from the GitHub release (publish-github-update.ps1). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Hand a downloaded update to Android's installer. The cook still confirms each install. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+</manifest>
